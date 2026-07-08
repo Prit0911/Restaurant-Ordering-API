@@ -185,7 +185,7 @@ README.md
 ```bash
 git clone https://github.com/Prit0911/Restaurant-Ordering-API.git
 
-cd restaurant-ordering-api
+cd Restaurant-Ordering-API
 ```
 
 ### Create Virtual Environment
@@ -369,10 +369,10 @@ PATCH
 **Prit Gajjar**
 
 GitHub:
-https://github.com/yourusername
+https://github.com/Prit0911
 
 LinkedIn:
-https://linkedin.com/in/your-linkedin
+https://www.linkedin.com/in/prit-gajjar-7377a1173
 
 ---
 
