@@ -372,7 +372,7 @@ GitHub:
 https://github.com/Prit0911
 
 LinkedIn:
-https://www.linkedin.com/in/prit-gajjar-7377a1173
+https://www.linkedin.com/in/prit-gajjar-09d1104
 
 ---
 
